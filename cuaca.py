@@ -56,6 +56,6 @@ while True:
     if response.status_code == 200:
         data = response.json()
         print(f"{data['name']}")
-        print(f"{data['main']['temp']}")
+        print(f"{data['main']['temp']} derajat Celcius")
     else:
         print(f"data tidak tersedia {response.status_code}")
